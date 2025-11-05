@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Gothic+A1&family=Quicksand:wght@300..700&display=swap');
+*{
+    margin:0%;
+    font-family: Helvetica, sans-serif;
+    font-weight: 500;
+}
+
+.scroll{
+    letter-spacing: 4px;
+    background-color: black;
+    color: white;
+    font-size: 6px;
+    margin: none;
+    padding-top:4px;
+    padding-bottom: 9px;
+}
+
+.nav{
+    background-color: #F8F7F4;
+    padding-left: 60px;
+    padding-top: 15px;
+    padding-bottom: 30px;
+}
+.type{
+    letter-spacing: 2px;
+    font-size: 12px;
+    padding:0px 20px;
+    text-decoration: none ;
+    color:black;
+}
+
+.logo{
+    margin-left: 230px;
+    margin-right:450px;
+}
+
+.svg{
+    padding-right:20px;
+    padding-top:10px;
+    
+}
