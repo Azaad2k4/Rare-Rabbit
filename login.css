@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Gothic+A1&family=Quicksand:wght@300..700&display=swap');
 *{
     margin:0%;
@@ -16,6 +17,7 @@
 }
 
 .nav{
+    position:sticky;
     background-color: #F8F7F4;
     padding-left: 60px;
     padding-top: 15px;
@@ -29,15 +31,29 @@
     color:black;
 }
 
-.logo{
+#footwear{
+    margin-right:250px;
+}
+
+#search{
+    margin-left:350px;
+}
+
+/* .logo{
     margin-left: 230px;
     margin-right:450px;
-}
+} */
 
 .svg{
     padding-right:20px;
     padding-top:10px;
     
+}
+
+.banner{
+    width: 100%;
+    height: auto;
+    margin-top: none;
 }
 
 /* Login CSS */
@@ -140,3 +156,4 @@ body {
   color: black;
   text-decoration: underline;
 }
+
